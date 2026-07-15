@@ -1,0 +1,700 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		302A0FE13007DB4C00811CB5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FA73007DB4C00811CB5 /* ContentView.swift */; };
+		302A0FE23007DB4C00811CB5 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FA83007DB4C00811CB5 /* MainTabView.swift */; };
+		302A0FE33007DB4C00811CB5 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FAA3007DB4C00811CB5 /* AppLinks.swift */; };
+		302A0FE43007DB4C00811CB5 /* HapticFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FAB3007DB4C00811CB5 /* HapticFeedback.swift */; };
+		302A0FE53007DB4C00811CB5 /* NotificationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FAC3007DB4C00811CB5 /* NotificationNames.swift */; };
+		302A0FE63007DB4C00811CB5 /* ShakeEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FAD3007DB4C00811CB5 /* ShakeEffect.swift */; };
+		302A0FE73007DB4C00811CB5 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FAF3007DB4C00811CB5 /* Achievement.swift */; };
+		302A0FE83007DB4C00811CB5 /* Checklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FB03007DB4C00811CB5 /* Checklist.swift */; };
+		302A0FE93007DB4C00811CB5 /* Destination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FB13007DB4C00811CB5 /* Destination.swift */; };
+		302A0FEA3007DB4C00811CB5 /* TravelExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FB23007DB4C00811CB5 /* TravelExtras.swift */; };
+		302A0FEB3007DB4C00811CB5 /* AppDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FB43007DB4C00811CB5 /* AppDataStore.swift */; };
+		302A0FEC3007DB4C00811CB5 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FB73007DB4C00811CB5 /* AchievementsView.swift */; };
+		302A0FED3007DB4C00811CB5 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FB93007DB4C00811CB5 /* OnboardingView.swift */; };
+		302A0FEE3007DB4C00811CB5 /* BudgetNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FBB3007DB4C00811CB5 /* BudgetNotesView.swift */; };
+		302A0FEF3007DB4C00811CB5 /* DayPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FBC3007DB4C00811CB5 /* DayPlanView.swift */; };
+		302A0FF03007DB4C00811CB5 /* DocumentsChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FBD3007DB4C00811CB5 /* DocumentsChecklistView.swift */; };
+		302A0FF13007DB4C00811CB5 /* PlannerHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FBE3007DB4C00811CB5 /* PlannerHubView.swift */; };
+		302A0FF23007DB4C00811CB5 /* TripTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FBF3007DB4C00811CB5 /* TripTimelineView.swift */; };
+		302A0FF33007DB4C00811CB5 /* Feature2View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC13007DB4C00811CB5 /* Feature2View.swift */; };
+		302A0FF43007DB4C00811CB5 /* Feature2ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC23007DB4C00811CB5 /* Feature2ViewModel.swift */; };
+		302A0FF53007DB4C00811CB5 /* PackingTemplatesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC33007DB4C00811CB5 /* PackingTemplatesSheet.swift */; };
+		302A0FF63007DB4C00811CB5 /* ToolsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC43007DB4C00811CB5 /* ToolsHubView.swift */; };
+		302A0FF73007DB4C00811CB5 /* Feature3View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC63007DB4C00811CB5 /* Feature3View.swift */; };
+		302A0FF83007DB4C00811CB5 /* Feature3ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC73007DB4C00811CB5 /* Feature3ViewModel.swift */; };
+		302A0FF93007DB4C00811CB5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FC93007DB4C00811CB5 /* SettingsView.swift */; };
+		302A0FFA3007DB4C00811CB5 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FCB3007DB4C00811CB5 /* StatsView.swift */; };
+		302A0FFB3007DB4C00811CB5 /* Feature1View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FCD3007DB4C00811CB5 /* Feature1View.swift */; };
+		302A0FFC3007DB4C00811CB5 /* Feature1ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FCE3007DB4C00811CB5 /* Feature1ViewModel.swift */; };
+		302A0FFD3007DB4C00811CB5 /* SharedUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FD33007DB4C00811CB5 /* SharedUI.swift */; };
+		302A0FFE3007DB4C00811CB5 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FD43007DB4C00811CB5 /* ShareSheet.swift */; };
+		302A0FFF3007DB4C00811CB5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FD73007DB4C00811CB5 /* AppDelegate.swift */; };
+		302A10003007DB4C00811CB5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FDE3007DB4C00811CB5 /* SceneDelegate.swift */; };
+		302A10013007DB4C00811CB5 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302A0FDF3007DB4C00811CB5 /* ViewController.swift */; };
+		302A10023007DB4C00811CB5 /* privacy_policy.md in Resources */ = {isa = PBXBuildFile; fileRef = 302A0FD13007DB4C00811CB5 /* privacy_policy.md */; };
+		302A10033007DB4C00811CB5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 302A0FD83007DB4C00811CB5 /* Assets.xcassets */; };
+		302A10053007DB4C00811CB5 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 302A0FDB3007DB4C00811CB5 /* LaunchScreen.storyboard */; };
+		302A10063007DB4C00811CB5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 302A0FDD3007DB4C00811CB5 /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2AD3449830052A6300EDDF00 /* JourneySensis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JourneySensis.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		302A0FA73007DB4C00811CB5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		302A0FA83007DB4C00811CB5 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		302A0FAA3007DB4C00811CB5 /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		302A0FAB3007DB4C00811CB5 /* HapticFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticFeedback.swift; sourceTree = "<group>"; };
+		302A0FAC3007DB4C00811CB5 /* NotificationNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationNames.swift; sourceTree = "<group>"; };
+		302A0FAD3007DB4C00811CB5 /* ShakeEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShakeEffect.swift; sourceTree = "<group>"; };
+		302A0FAF3007DB4C00811CB5 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		302A0FB03007DB4C00811CB5 /* Checklist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Checklist.swift; sourceTree = "<group>"; };
+		302A0FB13007DB4C00811CB5 /* Destination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Destination.swift; sourceTree = "<group>"; };
+		302A0FB23007DB4C00811CB5 /* TravelExtras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelExtras.swift; sourceTree = "<group>"; };
+		302A0FB43007DB4C00811CB5 /* AppDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDataStore.swift; sourceTree = "<group>"; };
+		302A0FB73007DB4C00811CB5 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		302A0FB93007DB4C00811CB5 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		302A0FBB3007DB4C00811CB5 /* BudgetNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetNotesView.swift; sourceTree = "<group>"; };
+		302A0FBC3007DB4C00811CB5 /* DayPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlanView.swift; sourceTree = "<group>"; };
+		302A0FBD3007DB4C00811CB5 /* DocumentsChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentsChecklistView.swift; sourceTree = "<group>"; };
+		302A0FBE3007DB4C00811CB5 /* PlannerHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerHubView.swift; sourceTree = "<group>"; };
+		302A0FBF3007DB4C00811CB5 /* TripTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTimelineView.swift; sourceTree = "<group>"; };
+		302A0FC13007DB4C00811CB5 /* Feature2View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feature2View.swift; sourceTree = "<group>"; };
+		302A0FC23007DB4C00811CB5 /* Feature2ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feature2ViewModel.swift; sourceTree = "<group>"; };
+		302A0FC33007DB4C00811CB5 /* PackingTemplatesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingTemplatesSheet.swift; sourceTree = "<group>"; };
+		302A0FC43007DB4C00811CB5 /* ToolsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsHubView.swift; sourceTree = "<group>"; };
+		302A0FC63007DB4C00811CB5 /* Feature3View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feature3View.swift; sourceTree = "<group>"; };
+		302A0FC73007DB4C00811CB5 /* Feature3ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feature3ViewModel.swift; sourceTree = "<group>"; };
+		302A0FC93007DB4C00811CB5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		302A0FCB3007DB4C00811CB5 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		302A0FCD3007DB4C00811CB5 /* Feature1View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feature1View.swift; sourceTree = "<group>"; };
+		302A0FCE3007DB4C00811CB5 /* Feature1ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feature1ViewModel.swift; sourceTree = "<group>"; };
+		302A0FD13007DB4C00811CB5 /* privacy_policy.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = privacy_policy.md; sourceTree = "<group>"; };
+		302A0FD33007DB4C00811CB5 /* SharedUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedUI.swift; sourceTree = "<group>"; };
+		302A0FD43007DB4C00811CB5 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		302A0FD73007DB4C00811CB5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		302A0FD83007DB4C00811CB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		302A0FD93007DB4C00811CB5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		302A0FDA3007DB4C00811CB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		302A0FDC3007DB4C00811CB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		302A0FDE3007DB4C00811CB5 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		302A0FDF3007DB4C00811CB5 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		3085298D4838B8F79FD9D7D3 /* Pods-JourneySensis.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JourneySensis.debug.xcconfig"; path = "Target Support Files/Pods-JourneySensis/Pods-JourneySensis.debug.xcconfig"; sourceTree = "<group>"; };
+		61F3E9E2B8070FD242A03135 /* Pods_JourneySensis.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JourneySensis.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		63C1F0F7620885300A8A2D30 /* Pods-JourneySensis.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JourneySensis.release.xcconfig"; path = "Target Support Files/Pods-JourneySensis/Pods-JourneySensis.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2AD3449530052A6300EDDF00 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E2F0DF9DE4996EEFD0844FA /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3085298D4838B8F79FD9D7D3 /* Pods-JourneySensis.debug.xcconfig */,
+				63C1F0F7620885300A8A2D30 /* Pods-JourneySensis.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		2AD3448F30052A6300EDDF00 = {
+			isa = PBXGroup;
+			children = (
+				302A0FE03007DB4C00811CB5 /* JourneySensis */,
+				2AD3449930052A6300EDDF00 /* Products */,
+				0E2F0DF9DE4996EEFD0844FA /* Pods */,
+				43A7AB3AF44B701546A82144 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		2AD3449930052A6300EDDF00 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2AD3449830052A6300EDDF00 /* JourneySensis.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		302A0FA93007DB4C00811CB5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FA73007DB4C00811CB5 /* ContentView.swift */,
+				302A0FA83007DB4C00811CB5 /* MainTabView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		302A0FAE3007DB4C00811CB5 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FAA3007DB4C00811CB5 /* AppLinks.swift */,
+				302A0FAB3007DB4C00811CB5 /* HapticFeedback.swift */,
+				302A0FAC3007DB4C00811CB5 /* NotificationNames.swift */,
+				302A0FAD3007DB4C00811CB5 /* ShakeEffect.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		302A0FB33007DB4C00811CB5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FAF3007DB4C00811CB5 /* Achievement.swift */,
+				302A0FB03007DB4C00811CB5 /* Checklist.swift */,
+				302A0FB13007DB4C00811CB5 /* Destination.swift */,
+				302A0FB23007DB4C00811CB5 /* TravelExtras.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		302A0FB53007DB4C00811CB5 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FB43007DB4C00811CB5 /* AppDataStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		302A0FB63007DB4C00811CB5 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FAE3007DB4C00811CB5 /* Helpers */,
+				302A0FB33007DB4C00811CB5 /* Models */,
+				302A0FB53007DB4C00811CB5 /* Persistence */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		302A0FB83007DB4C00811CB5 /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FB73007DB4C00811CB5 /* AchievementsView.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		302A0FBA3007DB4C00811CB5 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FB93007DB4C00811CB5 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		302A0FC03007DB4C00811CB5 /* Planner */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FBB3007DB4C00811CB5 /* BudgetNotesView.swift */,
+				302A0FBC3007DB4C00811CB5 /* DayPlanView.swift */,
+				302A0FBD3007DB4C00811CB5 /* DocumentsChecklistView.swift */,
+				302A0FBE3007DB4C00811CB5 /* PlannerHubView.swift */,
+				302A0FBF3007DB4C00811CB5 /* TripTimelineView.swift */,
+			);
+			path = Planner;
+			sourceTree = "<group>";
+		};
+		302A0FC53007DB4C00811CB5 /* Preparation */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FC13007DB4C00811CB5 /* Feature2View.swift */,
+				302A0FC23007DB4C00811CB5 /* Feature2ViewModel.swift */,
+				302A0FC33007DB4C00811CB5 /* PackingTemplatesSheet.swift */,
+				302A0FC43007DB4C00811CB5 /* ToolsHubView.swift */,
+			);
+			path = Preparation;
+			sourceTree = "<group>";
+		};
+		302A0FC83007DB4C00811CB5 /* Reference */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FC63007DB4C00811CB5 /* Feature3View.swift */,
+				302A0FC73007DB4C00811CB5 /* Feature3ViewModel.swift */,
+			);
+			path = Reference;
+			sourceTree = "<group>";
+		};
+		302A0FCA3007DB4C00811CB5 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FC93007DB4C00811CB5 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		302A0FCC3007DB4C00811CB5 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FCB3007DB4C00811CB5 /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		302A0FCF3007DB4C00811CB5 /* Wishboard */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FCD3007DB4C00811CB5 /* Feature1View.swift */,
+				302A0FCE3007DB4C00811CB5 /* Feature1ViewModel.swift */,
+			);
+			path = Wishboard;
+			sourceTree = "<group>";
+		};
+		302A0FD03007DB4C00811CB5 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FB83007DB4C00811CB5 /* Achievements */,
+				302A0FBA3007DB4C00811CB5 /* Onboarding */,
+				302A0FC03007DB4C00811CB5 /* Planner */,
+				302A0FC53007DB4C00811CB5 /* Preparation */,
+				302A0FC83007DB4C00811CB5 /* Reference */,
+				302A0FCA3007DB4C00811CB5 /* Settings */,
+				302A0FCC3007DB4C00811CB5 /* Stats */,
+				302A0FCF3007DB4C00811CB5 /* Wishboard */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		302A0FD23007DB4C00811CB5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FD13007DB4C00811CB5 /* privacy_policy.md */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		302A0FD53007DB4C00811CB5 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FD33007DB4C00811CB5 /* SharedUI.swift */,
+				302A0FD43007DB4C00811CB5 /* ShareSheet.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		302A0FD63007DB4C00811CB5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FD53007DB4C00811CB5 /* Components */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		302A0FE03007DB4C00811CB5 /* JourneySensis */ = {
+			isa = PBXGroup;
+			children = (
+				302A0FA93007DB4C00811CB5 /* App */,
+				302A0FB63007DB4C00811CB5 /* Core */,
+				302A0FD03007DB4C00811CB5 /* Features */,
+				302A0FD23007DB4C00811CB5 /* Resources */,
+				302A0FD63007DB4C00811CB5 /* Shared */,
+				302A0FD73007DB4C00811CB5 /* AppDelegate.swift */,
+				302A0FD83007DB4C00811CB5 /* Assets.xcassets */,
+				302A0FD93007DB4C00811CB5 /* Info.plist */,
+				302A0FDB3007DB4C00811CB5 /* LaunchScreen.storyboard */,
+				302A0FDD3007DB4C00811CB5 /* Main.storyboard */,
+				302A0FDE3007DB4C00811CB5 /* SceneDelegate.swift */,
+				302A0FDF3007DB4C00811CB5 /* ViewController.swift */,
+			);
+			path = JourneySensis;
+			sourceTree = "<group>";
+		};
+		43A7AB3AF44B701546A82144 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				61F3E9E2B8070FD242A03135 /* Pods_JourneySensis.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2AD3449730052A6300EDDF00 /* JourneySensis */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2AD344AB30052A6400EDDF00 /* Build configuration list for PBXNativeTarget "JourneySensis" */;
+			buildPhases = (
+				C1098EF85761E21D378D14BC /* [CP] Check Pods Manifest.lock */,
+				2AD3449430052A6300EDDF00 /* Sources */,
+				2AD3449530052A6300EDDF00 /* Frameworks */,
+				2AD3449630052A6300EDDF00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JourneySensis;
+			productName = JourneySensis;
+			productReference = 2AD3449830052A6300EDDF00 /* JourneySensis.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2AD3449030052A6300EDDF00 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					2AD3449730052A6300EDDF00 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 2AD3449330052A6300EDDF00 /* Build configuration list for PBXProject "JourneySensis" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2AD3448F30052A6300EDDF00;
+			productRefGroup = 2AD3449930052A6300EDDF00 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2AD3449730052A6300EDDF00 /* JourneySensis */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2AD3449630052A6300EDDF00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				302A10023007DB4C00811CB5 /* privacy_policy.md in Resources */,
+				302A10033007DB4C00811CB5 /* Assets.xcassets in Resources */,
+				302A10053007DB4C00811CB5 /* LaunchScreen.storyboard in Resources */,
+				302A10063007DB4C00811CB5 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C1098EF85761E21D378D14BC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JourneySensis-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2AD3449430052A6300EDDF00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				302A0FE13007DB4C00811CB5 /* ContentView.swift in Sources */,
+				302A0FE23007DB4C00811CB5 /* MainTabView.swift in Sources */,
+				302A0FE33007DB4C00811CB5 /* AppLinks.swift in Sources */,
+				302A0FE43007DB4C00811CB5 /* HapticFeedback.swift in Sources */,
+				302A0FE53007DB4C00811CB5 /* NotificationNames.swift in Sources */,
+				302A0FE63007DB4C00811CB5 /* ShakeEffect.swift in Sources */,
+				302A0FE73007DB4C00811CB5 /* Achievement.swift in Sources */,
+				302A0FE83007DB4C00811CB5 /* Checklist.swift in Sources */,
+				302A0FE93007DB4C00811CB5 /* Destination.swift in Sources */,
+				302A0FEA3007DB4C00811CB5 /* TravelExtras.swift in Sources */,
+				302A0FEB3007DB4C00811CB5 /* AppDataStore.swift in Sources */,
+				302A0FEC3007DB4C00811CB5 /* AchievementsView.swift in Sources */,
+				302A0FED3007DB4C00811CB5 /* OnboardingView.swift in Sources */,
+				302A0FEE3007DB4C00811CB5 /* BudgetNotesView.swift in Sources */,
+				302A0FEF3007DB4C00811CB5 /* DayPlanView.swift in Sources */,
+				302A0FF03007DB4C00811CB5 /* DocumentsChecklistView.swift in Sources */,
+				302A0FF13007DB4C00811CB5 /* PlannerHubView.swift in Sources */,
+				302A0FF23007DB4C00811CB5 /* TripTimelineView.swift in Sources */,
+				302A0FF33007DB4C00811CB5 /* Feature2View.swift in Sources */,
+				302A0FF43007DB4C00811CB5 /* Feature2ViewModel.swift in Sources */,
+				302A0FF53007DB4C00811CB5 /* PackingTemplatesSheet.swift in Sources */,
+				302A0FF63007DB4C00811CB5 /* ToolsHubView.swift in Sources */,
+				302A0FF73007DB4C00811CB5 /* Feature3View.swift in Sources */,
+				302A0FF83007DB4C00811CB5 /* Feature3ViewModel.swift in Sources */,
+				302A0FF93007DB4C00811CB5 /* SettingsView.swift in Sources */,
+				302A0FFA3007DB4C00811CB5 /* StatsView.swift in Sources */,
+				302A0FFB3007DB4C00811CB5 /* Feature1View.swift in Sources */,
+				302A0FFC3007DB4C00811CB5 /* Feature1ViewModel.swift in Sources */,
+				302A0FFD3007DB4C00811CB5 /* SharedUI.swift in Sources */,
+				302A0FFE3007DB4C00811CB5 /* ShareSheet.swift in Sources */,
+				302A0FFF3007DB4C00811CB5 /* AppDelegate.swift in Sources */,
+				302A10003007DB4C00811CB5 /* SceneDelegate.swift in Sources */,
+				302A10013007DB4C00811CB5 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		302A0FDB3007DB4C00811CB5 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				302A0FDA3007DB4C00811CB5 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		302A0FDD3007DB4C00811CB5 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				302A0FDC3007DB4C00811CB5 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2AD344AC30052A6400EDDF00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3085298D4838B8F79FD9D7D3 /* Pods-JourneySensis.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JourneySensis/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Jojynuarny Sensis";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cem.j08rn3ys3ns1s;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2AD344AD30052A6400EDDF00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 63C1F0F7620885300A8A2D30 /* Pods-JourneySensis.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JourneySensis/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Jojynuarny Sensis";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cem.j08rn3ys3ns1s;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2AD344AE30052A6400EDDF00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2AD344AF30052A6400EDDF00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2AD3449330052A6300EDDF00 /* Build configuration list for PBXProject "JourneySensis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AD344AE30052A6400EDDF00 /* Debug */,
+				2AD344AF30052A6400EDDF00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2AD344AB30052A6400EDDF00 /* Build configuration list for PBXNativeTarget "JourneySensis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AD344AC30052A6400EDDF00 /* Debug */,
+				2AD344AD30052A6400EDDF00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2AD3449030052A6300EDDF00 /* Project object */;
+}
